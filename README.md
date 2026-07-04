@@ -60,4 +60,3 @@ their console implementations. This means a new input method (e.g. an AI player)
 display (e.g. a GUI) can be added by implementing those interfaces, without changing
 game logic. `WinChecker` only reads a `Board` through its public accessors, keeping
 win-detection independent of how the board is rendered or played.
-# Tic-Tac-Toe
